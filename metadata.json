@@ -1,0 +1,6 @@
+{
+  "name": "ScholarSync",
+  "description": "An AI-powered study assistant with camera solver, flashcards, and revision tools.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
